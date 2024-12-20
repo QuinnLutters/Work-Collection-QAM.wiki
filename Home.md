@@ -38,6 +38,6 @@ In my 4th semester, I created a group project for a client in which we made a st
 
 This semester I have been busy with my group creating a proof of concept to help improve the passing rate of driving exams. Our solution was to create a learning app called DRIVEN. In this app, users can study all aspects of driving.   
 [DRIVEN Figma Prototype](https://www.figma.com/proto/ezeL6hA6xtFOJux9bW9tlG/Partout-CBR-deliverables?node-id=1-516&t=3msLZowNaFKY9qaj-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A675)   
-[Demo video DRIVEN](hhttps://youtu.be/LPZWu8PknQM)
+[Demo video DRIVEN](https://youtu.be/LPZWu8PknQM)
 
 
