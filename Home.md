@@ -20,13 +20,13 @@ This is one of the first website in which have explored using JS. I used JS to h
 [Codenames-Game](https://i512232.hera.fontysict.net/Codenames/) | 
 [Codenames-Code](https://github.com/QuinnLutters/Work-Collection-QAM/tree/Codenames-Game)
 
-* Blender room diorama
+* **Blender room diorama**
 Since blender is a software I thrive in and find fun to use I have created multiple diaromas with it.
-[Room Diorama]
-[island Diorama]
+[Room Diorama](https://github.com/QuinnLutters/Work-Collection-QAM/wiki/Room-Diorama) |
+[island Diorama](https://github.com/QuinnLutters/Work-Collection-QAM/wiki/Island-diorama)
 
-* flutter stress management app
+* **flutter stress management app**
 In my 4th semester I have created a group project for a client in which mwe made a stress management app called virtual buddy. We made this app called virtual buddy, and the app is supposed to use smart wach metrics to measure your stress levels. If you would be experiencing stress our app would send a notification, which then starts a conversation wth our AI, which you could talk to and it would try o lower your stress, by giving things to, or by talking to you. [figma demo] [link to code].
 
-* Driving learning app
+* **Driving learning app**
 Tihs semester I Have been busy with my group to create a proof of cocnept which helpt to improve the passing rate of driving exams. Our solution was to create a learning app called DRVN, in this app users can study all aspects of driving. [figma preview] [app demo]
