@@ -36,7 +36,6 @@ In my 4th semester, I created a group project for a client in which we made a st
 
 ### Driving learning app
 
-This semester I have been busy with my group creating a proof of concept to help improve the passing rate of driving exams. Our solution was to create a learning app called DRIVEN. In this app, users can study all aspects of driving.  
-[Figma preview](https://www.figma.com/proto/rhXTpZ3zvKKf1wK0vNJXHx/App-design?node-id=425-792&t=tRGSkF0XypbVFJfw-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=425%3A528)   
+This semester I have been busy with my group creating a proof of concept to help improve the passing rate of driving exams. Our solution was to create a learning app called DRIVEN. In this app, users can study all aspects of driving.   
 [Demo video DRIVEN app](https://youtu.be/LPZWu8PknQM)
 
