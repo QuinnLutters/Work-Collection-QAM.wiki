@@ -40,4 +40,7 @@ This semester I have been busy with my group creating a proof of concept to help
 [Virtual buddy code](https://github.com/QuinnLutters/Work-Collection-QAM/tree/Virtual-buddy-app/lib)
 [Demo video DRIVEN app](https://youtu.be/LPZWu8PknQM)
 
+[Semester 2 portfolio](https://i512232.hera.fontysict.net/PortfolioSem2/index.html)   
+[Portfolio website code](https://github.com/QuinnLutters/Work-Collection-QAM/tree/Semester2-Portfolio)
+
 
