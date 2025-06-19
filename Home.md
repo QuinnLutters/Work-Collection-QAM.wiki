@@ -7,19 +7,19 @@ This git provides you with projects that I'm proud of, which I have created thro
 ### Second semester portfolio
 
 This is the first portfolio that I created while actually coding it myself. This website is now two years old.  
-[Semester 2 portfolio](https://i512232.hera.fontysict.net/PortfolioSem2/index.html)   
+[Semester 2 portfolio](https://quinnlutters.github.io/Work-Collection-QAM/portfolio-sm2/)   
 [Portfolio website code](https://github.com/QuinnLutters/Work-Collection-QAM/tree/Semester2-Portfolio)
 
 ### Divoom-Ditoo
 
 This is one of the first websites in which I explored using JS. I used JS to create an on-scroll effect on two cards swooshing in from the side of the screen. I created this website to get started with coding again last year after the summer break.  
-[Divoom-Ditoo Website](https://i512232.hera.fontysict.net/Divoom-Ditoo/)   
+[Divoom-Ditoo Website](https://quinnlutters.github.io/Work-Collection-QAM/divoom-ditoo/)   
 [Divoom-Ditoo code](https://github.com/QuinnLutters/Work-Collection-QAM/tree/Divoom-Ditoo-website) 
 
 ### Codenames game
 
 I created this game while only using JS to create my HTML objects and randomly adding classes to each card. This project really challenged me to improve my JS skills.  
-[Codenames-Game](https://i512232.hera.fontysict.net/Codenames/)   
+[Codenames-Game](https://quinnlutters.github.io/Work-Collection-QAM/codenames/)   
 [Codenames-Code](https://github.com/QuinnLutters/Work-Collection-QAM/tree/Codenames-Game)
 
 ### Blender room diorama
